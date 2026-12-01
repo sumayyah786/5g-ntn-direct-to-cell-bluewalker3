@@ -6,6 +6,7 @@ Project Title
 3GPP 5G NTN Direct-to-Cell Simulation: BlueWalker 3 Over Hyderabad
 
 OVERVIEW
+
 This project is a four-step MATLAB simulation that checks whether an ordinary smartphone in Hyderabad, India (17.395° N, 78.471° E) can connect directly to a Low Earth Orbit (LEO) satellite without a dish antenna. It models AST SpaceMobile’s BlueWalker 3 satellite (NORAD ID 53807) operating at 2 GHz (3GPP NTN S-band).
 
 Normal 5G networks are built for stationary cell towers located a few kilometers away. When a regular phone (0 dBi antenna, 7 dB noise figure) tries to talk directly to a fast-moving LEO satellite hundreds of kilometers up, 
